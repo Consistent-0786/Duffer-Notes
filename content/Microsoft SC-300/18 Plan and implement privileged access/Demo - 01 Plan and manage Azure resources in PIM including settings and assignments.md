@@ -1,0 +1,1 @@
+![[Microsoft_Entra_ID_PIM_Step_by_Step_Guide.pdf]]
