@@ -1,0 +1,1 @@
+![[Creating_a_Scheduled_Analytics_Rule.pdf]]
